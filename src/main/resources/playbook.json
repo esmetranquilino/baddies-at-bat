@@ -1,0 +1,263 @@
+[
+  {
+    "id": "baseball-field",
+    "skillLevel": "ROOKIE",
+    "title": "The Diamond",
+    "baddieExplanation": "Meet the diamond aka the field. Those four bases create a diamond shape, which is how the field got its iconic name.",
+    "liveGameTip": "Look for the pitcher's mound right in the center of the diamond—everything starts there!",
+    "mlbCitation": "https://mktg.mlbstatic.com/mlb/official-information/2026-official-baseball-rules.pdf"
+  },
+
+  {
+    "id": "player-positions",
+    "skillLevel": "ROOKIE",
+    "title": "Meet the Squad",
+    "baddieExplanation": "Every position in baseball has a number, bestie! 💖 Pitcher is 1, catcher is 2, first base is 3, second base is 4, third base is 5, shortstop is 6, left field is 7, center field is 8, and right field is 9.",
+    "liveGameTip": "During a game, if you hear 'the batter hit it into the 3-4 hole,' they're talking about the gap between the first baseman (3) and second baseman (4). Baseball has its own little code!",
+    "mlbCitation": "https://www.mlb.com/official-information/basics/field"
+  },
+
+  {
+    "id": "innings",
+    "skillLevel": "ROOKIE",
+    "title": "Nine Innings of Drama",
+    "baddieExplanation": "A standard baseball game has nine innings, and each inning has two halves! The visiting team bats in the top, and the home team bats in the bottom. And after the top of the 7th inning, it's time for the iconic 7th inning stretch, when fans stand up, stretch, and often sing 'Take Me Out to the Ball Game.' A little intermission, if you will!",
+    "liveGameTip": "That little triangle on the scoreboard is your cheat sheet! 🔺 Pointing up means the visiting team is batting (top), and pointing down 🔻 means the home team is batting (bottom).",
+    "mlbCitation": "https://www.mlb.com/glossary/rules/regulation-game"
+  },
+
+  {
+    "id": "types-of-hits",
+    "skillLevel": "ROOKIE",
+    "title": "The Hit List",
+    "baddieExplanation": "There are four types of hits, and each gets a batter a little farther around the diamond! A single gets you to first base. One base, one little slay! A double means the batter makes it to second base in one hit. Two bases, baby! A triple gets the batter all the way to third base in one hit. She's on a roll! A home run sends the batter around all four bases and back home. The ultimate slay!",
+    "liveGameTip": "Watch the outfielders—the farther back they have to chase the ball, the more bases the runner is taking! 💖",
+    "mlbCitation": "https://www.mlb.com/glossary/standard-stats/hit"
+  },
+
+  {
+    "id": "batter-count",
+    "skillLevel": "ROOKIE",
+    "title": "The Batter's Situation",
+    "baddieExplanation": "Every batter starts with a count of 0 balls and 0 strikes. A ball is a pitch outside the strike zone that the batter doesn't swing at. The strike zone is the area over home plate that roughly extends from the batter's midsection down to their knees. A strike is called when a batter swings and misses or doesn't swing at a pitch that passes through the strike zone. Four balls means the batter gets a free pass to first base (aka a walk), while three strikes means they're out (aka a strikeout). You'll see strikeouts marked with a K, and sometimes a backward K when the batter strikes out looking! And when the count reaches 3 balls and 2 strikes? That's a full count! Talk about pressure!",
+    "liveGameTip": "Watch the scoreboard, four balls means a walk to first! Three strikes means a strikeout: a regular K means the batter swung and missed, while a backward K means they struck out without swinging. And a 3-2 count? That's a full count!",
+    "mlbCitation": "https://www.mlb.com/glossary/standard-stats/strikeout"
+  },
+
+  {
+    "id": "baseball-outs",
+    "skillLevel": "ROOKIE",
+    "title": "That's an Out!",
+    "baddieExplanation": "An out happens when a batter or runner is ruled out by the defense. Each team gets three outs while batting before their turn is over and the teams switch sides. Basically, the defense is trying to get three outs to end the inning!",
+    "liveGameTip": "If you're watching a game, keep an eye on the out count! You'll see 0, 1, or 2 outs displayed on the scoreboard. Once it reaches 3, the teams switch sides and the next half-inning begins.",
+    "mlbCitation": "https://www.mlb.com/glossary/standard-stats/out"
+  },
+
+  {
+    "id": "fly-out",
+    "skillLevel": "ALL_STAR",
+    "title": "Caught in the Air",
+    "baddieExplanation": "Not all outs are created equal! A fly out (F) happens when a fielder catches a ball hit in the air. The batter is out as soon as the ball is caught.",
+    "liveGameTip": "During a game, you might hear the announcer call a 'fly ball out,' 'pop-up,' or 'pop out' when a batter hits the ball in the air and a fielder catches it.",
+    "mlbCitation": "https://www.mlb.com/glossary/standard-stats/flyout"
+  },
+
+  {
+    "id": "line-out",
+    "skillLevel": "ALL_STAR",
+    "title": "Straight to the Glove",
+    "baddieExplanation": "A line out happens when the batter hits the ball hard and straight through the air, but a fielder catches it before it hits the ground. A hard hit, but no base for you!",
+    "liveGameTip": "If you're watching a game, listen for the announcer to call a 'line drive' followed by an out. That means the batter hit the ball hard and straight, but a fielder caught it before it touched the ground!",
+    "mlbCitation": "https://mktg.mlbstatic.com/mlb/official-information/2026-official-baseball-rules.pdf"
+  },
+
+  {
+    "id": "ground-out",
+    "skillLevel": "ALL_STAR",
+    "title": "Ground Control",
+    "baddieExplanation": "A ground out happens when the batter hits the ball along the ground and a fielder picks it up and throws it to first base before the batter can get there. The defense scoops it up, makes the play, and that's one out!",
+    "liveGameTip": "If you're watching a game, listen for the announcer to call a 'ground ball' or 'ground out.' Watch the infielders scoop up the ball and throw it to first base to get the batter out! ",
+    "mlbCitation": "https://www.mlb.com/glossary/standard-stats/groundout"
+  },
+
+  {
+    "id": "double-play",
+    "skillLevel": "ALL_STAR",
+    "title": "A Two-for-One Deal",
+    "baddieExplanation": "A double play is two outs on one play! A common example is when the defense fields a ground ball, gets the runner out at second, then throws to first to get the batter out.",
+    "liveGameTip": "During a game, listen for the announcer to say 'turn two'! It means the defense is trying to get two outs on the same play.",
+    "mlbCitation": "https://www.mlb.com/glossary/standard-stats/double-play"
+  },
+
+  {
+    "id": "force-play",
+    "skillLevel": "ALL_STAR",
+    "title": "Force to Move",
+    "baddieExplanation": "A force play happens when a runner has to advance to the next base because the batter is running to first. If the defense gets the ball to that base before the runner arrives, they're out! No choice but to move, bestie!",
+    "liveGameTip": "During a game, look at the runner on first when the batter hits a ground ball. The defense may throw to second base to force the runner out. No tag needed!",
+    "mlbCitation": "https://www.mlb.com/glossary/rules/force-play"
+  },
+
+  { "id": "tag-out",
+    "skillLevel": "ALL_STAR",
+    "title": "Tag, You're Out!",
+    "baddieExplanation": "A fielder holding the ball touches a runner who is not touching a base. This happens on attempted steals, pickoffs (when a runner leads too far off a base), or when a runner is not forced to advance.",
+    "liveGameTip": "During a game, look for a fielder chasing down a runner and tagging them before they reach the next base. That's a tag out!",
+    "mlbCitation":"https://www.mlb.com/cut4/ranking-every-kind-of-baseball-out-c284672554"
+  },
+
+  {
+    "id": "batter-average",
+    "skillLevel": "VETERAN",
+    "title": "The Hitting Report: AVG",
+    "baddieExplanation": "Batting average (AVG) shows how often a player gets a hit when they step up to bat. It's calculated by dividing their hits by their official at-bats. ",
+    "liveGameTip": "If a player has a .300 average, they're getting a hit about 3 out of every 10 at-bats. The higher the average, the more often they're hitting their way on base!",
+    "mlbCitation": "https://www.mlb.com/glossary/standard-stats/batting-average"
+  },
+
+  {
+    "id": "batter-home-runs",
+    "skillLevel": "VETERAN",
+    "title": "The Hitting Report: HR",
+    "baddieExplanation": "A home run (HR) happens when a batter hits the ball out of the playing field in fair territory, allowing them to round all four bases and score a run! Any teammates already on base get to score too. It's the ultimate power move at the plate!",
+    "liveGameTip": "During a game, if a batter hits a ball over the outfield fence in fair territory, that's a home run!",
+    "mlbCitation": "https://www.mlb.com/glossary/standard-stats/home-run"
+  },
+
+  {
+    "id": "batter-rbi",
+    "skillLevel": "VETERAN",
+    "title": "The Hitting Report: RBI",
+    "baddieExplanation": "Runs batted in (RBI) show how many runs a player has helped their team score. Every time they get credit for bringing a run home, their RBI total goes up!",
+    "liveGameTip": "If you're watching a game, pay attention to situations with runners in scoring position (second or third base). When a batter gets a hit and a runner crosses home plate, check the box score to see how many RBIs the batter earned.",
+    "mlbCitation": "https://www.mlb.com/glossary/standard-stats/runs-batted-in"
+  },
+
+  {
+    "id": "batter-ops",
+    "skillLevel": "VETERAN",
+    "title": "The Hitting Report: OPS",
+    "baddieExplanation": "OPS (On-Base Plus Slugging) shows how well a player gets on base and hits for power. It combines two stats: on-base percentage (OBP) and slugging percentage (SLG). A higher OPS generally means a player is getting on base more often and hitting the ball with more power! ",
+    "liveGameTip": "If you're watching a game, look for OPS next to a player's name in the on-screen stats. Compare it with other players to see who has been performing better at the plate.",
+    "mlbCitation": "https://www.mlb.com/glossary/standard-stats/on-base-plus-slugging"
+  },
+
+  {
+    "id": "batter-stats",
+    "skillLevel": "VETERAN",
+    "title": "The Batter's Box Score",
+    "baddieExplanation": "A player's game-day stats show how they performed at the plate. For example, if a player's game-day stats read 1-3, BB, F8, it means that he got 1 hit in 3 at-bats. The BB means he earned a walk, and the F8 means he hit a fly ball that was caught by the center fielder (position 8). Basically, the player got one hit, drew a walk, and flied out to center field during the game. Note: A walk doesn't count as an official at-bat.",
+    "liveGameTip": "If you're watching a game, look for the player's stat line in the scoreboard or on-screen graphics. You'll often see numbers and abbreviations like 1-3, K, or F8 that show how the player performed during that game.",
+    "mlbCitation": "https://www.mlb.com/glossary/standard-stats"
+  },
+
+  {
+    "id": "pitcher-types",
+    "skillLevel": "VETERAN",
+    "title": "The Mound Crew",
+    "baddieExplanation": "There are three types of pitchers, and each has a role to play! Starters kick off the game and pitch the first few innings. Relievers come in to take over when the starter needs a break. Closers usually take the mound at the end of a close game to lock in the win. 💅⚾",
+    "liveGameTip": "If you're watching a game, check the bullpen (where relief pitchers warm up). When you see pitchers warming up, a pitching change could be coming! Keep an eye out for who's getting ready to take the mound.",
+    "mlbCitation": "https://www.mlb.com/glossary"
+  },
+
+  {
+    "id": "pitcher-record",
+    "skillLevel": "VETERAN",
+    "title": "The Pitcher Report: Record",
+    "baddieExplanation": "A pitcher's record shows their starts and wins and losses. Starts (GS) track how many games they've started, while Record (W-L) shows how many games they've won and lost. These stats give you a quick look at their experience as a starting pitcher!",
+    "liveGameTip": "If you're watching a game, look for the pitcher's name and record on the broadcast. You'll often see their wins and losses displayed as two numbers, like 8-3, meaning they've earned 8 wins and 3 losses.",
+    "mlbCitation": "https://www.mlb.com/glossary/standard-stats/games-started"
+  },
+
+  {
+    "id": "pitcher-era",
+    "skillLevel": "VETERAN",
+    "title": "The Pitcher Report: ERA",
+    "baddieExplanation": "ERA (Earned Run Average) measures how many earned runs a pitcher allows per nine innings. A lower ERA generally means they're doing a better job of preventing the other team from scoring.",
+    "liveGameTip": "If you're watching a game, compare the starting pitcher's ERA with the other team's pitcher. It can give you an idea of how they've performed at preventing runs throughout the season",
+    "mlbCitation": "https://www.mlb.com/glossary/standard-stats/earned-run-average"
+  },
+
+  {
+    "id": "pitcher-performance",
+    "skillLevel": "VETERAN",
+    "title": "The Pitcher Report: Performance ",
+    "baddieExplanation": "A pitcher's performance is measured by how many innings they pitch (IP), batters they strike out (K), and walks they allow (BB). WHIP (Walks plus Hits per Inning Pitched) combines walks and hits to show how many runners they allow on base per inning. These stats give you a quick look at how well a pitcher performs on the mound! ",
+    "liveGameTip": "If you're watching a game, keep an eye on the pitcher's stats as the game goes on. Notice how their innings pitched and strikeout totals increase, and watch for walks and hits that allow runners to reach base.",
+    "mlbCitation": "https://www.mlb.com/glossary/standard-stats/innings-pitched"
+  },
+
+  {
+    "id": "pitcher-save",
+    "skillLevel": "VETERAN",
+    "title": "The Pitcher Report: SV",
+    "baddieExplanation": "Saves (SV) are mostly a stat for relief pitchers. They track how often a reliever finishes a game while protecting their team's lead. This usually happens in close games when they're brought in to help secure the win. Basically, they're there to shut things down and seal the deal!",
+    "liveGameTip": "If you're watching a close game in the later innings, pay attention when a relief pitcher enters to protect their team's lead. If they finish the game without giving up that lead, they may earn a save!",
+    "mlbCitation": "https://www.mlb.com/glossary/standard-stats/save"
+  },
+
+  {
+    "id": "pitcher-line",
+    "skillLevel": "VETERAN",
+    "title": "The Pitcher's Final Line",
+    "baddieExplanation": "A pitcher's final line is a summary of how they performed during the game. It usually shows innings pitched (IP), hits allowed (H), runs allowed (R), earned runs (ER), walks (BB), and strikeouts (K). Think of it as their game-day report card!",
+    "liveGameTip": "When you're watching a game, look at the pitcher's final line. For example, 6 IP, 5 H, 2 R, 2 ER, 1 BB, 7 K means they pitched 6 innings, allowed 5 hits and 2 runs (both earned), walked 1 batter, and struck out 7.",
+    "mlbCitation": "https://www.mlb.com/glossary"
+  },
+
+  {
+    "id": "stolen-base",
+    "skillLevel": "HALL_OF_FAMER",
+    "title": "On the Run!",
+    "baddieExplanation": "A stolen base happens when a runner advances to the next base while the pitcher is throwing the ball to home plate, without the batter hitting it! It takes speed, timing, and a little bit of confidence to catch the defense off guard. If they make it safely, that's a stolen base!",
+    "liveGameTip": "If you're watching a game, keep an eye on runners taking a lead off first base. Watch how far they move away from the bag and whether the pitcher tries to pick them off. When the pitcher starts delivering the pitch, see if the runner makes a break for second. If they beat the catcher's throw and get there safely, that's a stolen base (SB)!",
+    "mlbCitation": "https://www.mlb.com/glossary/standard-stats/stolen-base"
+  },
+
+  {
+    "id": "sacrifice-fly",
+    "skillLevel": "HALL_OF_FAMER",
+    "title": "One for the Team",
+    "baddieExplanation": "A sacrifice fly (sac fly) happens when a batter hits a fly ball that's caught by a fielder, allowing a runner on base to tag up and advance, usually scoring a run. The batter gets an out, but their team gets a chance to bring a runner home. Talk about taking one for the team!",
+    "liveGameTip": "During a game, look for a runner on third base when there's less than two outs. If the batter hits a fly ball and the fielder catches it, watch to see if the runner tags up (touches the base after the catch) and sprints home. If they score, the batter gets a sacrifice fly!",
+    "mlbCitation": "https://www.mlb.com/glossary/standard-stats/sacrifice-fly"
+  },
+
+  {
+    "id": "sacrifice-bunt",
+    "skillLevel": "HALL_OF_FAMER",
+    "title": "The Perfect Little Bunt",
+    "baddieExplanation": "A sacrifice bunt (sac bunt) happens when a batter lightly taps the ball into the infield so the defense can make an easy out at first base, giving a runner time to advance to the next base. The batter gives up their chance to get a hit to help their teammate get closer to scoring. Talk about a team player!",
+    "liveGameTip": "When watching a game, look for a runner on base when the batter squares up and holds the bat out in front of them. That's a bunt! Watch where the ball rolls and see if the defense chooses to get the batter out at first while the runner advances. It's all about moving that runner into scoring position! ",
+    "mlbCitation": "https://www.mlb.com/glossary/standard-stats/sacrifice-bunt"
+  },
+
+  {
+    "id": "intentional-walk",
+    "skillLevel": "HALL_OF_FAMER",
+    "title": "Walk This Way",
+    "baddieExplanation": "An intentional walk happens when the pitcher deliberately throws four pitches outside the strike zone (or the manager signals for the batter to take first base without any pitches). It's a strategy teams use to avoid facing a dangerous hitter or set up a better matchup. Basically, they're saying, 'We'll take our chances with the next batter!",
+    "liveGameTip": "During a game, if you see the batter head straight to first base without swinging, that's an intentional walk! Check the runners on base and the score to see why the manager might have made that move!",
+    "mlbCitation": "https://www.mlb.com/glossary/standard-stats/intentional-walk"
+  },
+
+  {
+    "id": "fastballs",
+    "skillLevel": "HALL_OF_FAMER",
+    "title": "Bring the Heat",
+    "baddieExplanation": "Fastballs are all about speed, but each type has its own movement! A four-seam fastball travels straight and can look like it's rising. A two-seam fastball moves sideways, while a sinker drops downward. A cutter makes a sharp, tight turn in the opposite direction of a two-seamer. Same fastball energy, different moves!",
+    "liveGameTip": "Look for the pitch type on the broadcast. Watch how the ball moves toward home plate: four-seamers stay straight, two-seamers tail sideways, sinkers drop, and cutters make a quick turn!",
+    "mlbCitation": "https://www.mlb.com/glossary/pitch-types"
+  },
+
+  {
+    "id": "offspeed-pitches",
+    "skillLevel": "HALL_OF_FAMER",
+    "title": "The Pitch That Tricks",
+    "baddieExplanation": "Off-speed pitches are designed to mess with a batter's timing! A slider breaks sideways, while a curveball has a bigger, looping movement that drops toward the plate. A changeup looks like a fastball but arrives slower, making the batter swing too early. A splitter also looks like a fastball before suddenly diving downward. It's all about keeping batters guessing!",
+    "liveGameTip": "Pay attention to how the ball moves and how the batter reacts. Look for a slider sweeping sideways, a curveball looping down, a changeup arriving slower than expected, or a splitter suddenly dropping!",
+    "mlbCitation": "https://www.mlb.com/glossary/pitch-types"
+  }
+
+
+]
